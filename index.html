@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weboras – How the Web Works, Online Safety and Everyday Digital Skills</title>
+<meta name="description" content="Weboras is a plain-language guide to the web: how websites load, how to browse safely, how passwords and updates protect you, and the digital skills everyone can learn.">
+<!-- Allow Google crawlers (Search, Ads landing page review, AdSense) to read this page -->
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="googlebot" content="index, follow">
+<meta name="AdsBot-Google" content="index, follow">
+<meta name="Mediapartners-Google" content="index, follow">
+<meta name="theme-color" content="#1d1b4f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1b4f;--bg:#f7f6ff;--blue:#3b5bff;--coral:#ff6b57;--mint:#5fe0b7;--sun:#ffcf33;--mute:#53527a;--line:#dcdaf5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans',Arial,sans-serif;font-size:18px;line-height:1.7;color:var(--ink);background:var(--bg)}
+h1,h2,h3,nav,.logo,.tag,summary{font-family:'Space Grotesk','Trebuchet MS',Arial,sans-serif}
+h1,h2,h3{line-height:1.12;font-weight:700}
+a{color:var(--blue)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1110px;margin:0 auto;padding:0 22px}
+header{background:var(--bg);position:sticky;top:0;z-index:5;border-bottom:2px solid var(--ink)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:64px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:27px;color:var(--ink);text-decoration:none}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:15.5px;font-weight:500}
+nav a{color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--blue)}
+.hero{background:var(--blue);color:#fff;padding:60px 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center}
+.tag{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;font-size:14px;padding:3px 14px;border-radius:8px;margin-bottom:16px}
+.hero h1{font-size:clamp(40px,6.2vw,72px)}
+.hero p{margin-top:16px;color:#dfe4ff;max-width:500px}
+.hero svg{width:100%;height:auto;display:block}
+section{padding:72px 0}
+.white{background:#fff}
+.head{max-width:640px;margin-bottom:36px}
+.head h2{font-size:clamp(30px,4.6vw,46px)}
+.head p{color:var(--mute);margin-top:10px}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:26px;counter-reset:s}
+.flow div{background:var(--bg);border:2px solid var(--ink);border-radius:16px;padding:22px 18px;position:relative;text-align:center}
+.flow div:after{content:"";position:absolute;right:-20px;top:50%;width:14px;height:14px;border-top:4px solid var(--blue);border-right:4px solid var(--blue);transform:translateY(-50%) rotate(45deg)}
+.flow div:last-child:after{display:none}
+.flow svg{width:72px;height:72px}
+.flow h3{font-size:21px;margin:6px 0 4px}
+.flow p{font-size:15.5px;color:var(--mute);line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{border:2px solid var(--ink);border-radius:18px;padding:20px;background:#fff}
+.card svg{width:64px;height:64px;margin-bottom:8px}
+.card h3{font-size:23px;margin-bottom:4px}
+.card p{font-size:16px;color:var(--mute);line-height:1.6}
+.k1{background:#e7ecff}.k2{background:#ffe6e1}.k3{background:#dcfaf0}.k4{background:#fff3c6}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+.split svg{width:100%;height:auto;display:block;border-radius:20px;border:2px solid var(--ink);background:#fff}
+.split h2{font-size:clamp(30px,4.4vw,42px);margin-bottom:12px}
+.split p{color:var(--mute);margin-bottom:10px}
+.chk{list-style:none;margin-top:8px}
+.chk li{margin:10px 0;padding-left:34px;position:relative}
+.chk li:before{content:"";position:absolute;left:0;top:7px;width:20px;height:20px;border-radius:5px;background:var(--mint);border:2px solid var(--ink)}
+.chk li:after{content:"";position:absolute;left:6px;top:11px;width:8px;height:4px;border-left:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);transform:rotate(-45deg)}
+.dark{background:var(--ink);color:#fff}
+.dark .head p,.dark .gl p{color:#c9c8ee}
+.gl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.gl div{border:2px solid #4a48a0;border-radius:14px;padding:16px 18px;background:#26246a}
+.gl b{font:700 21px 'Space Grotesk',Arial,sans-serif;color:var(--sun);display:block}
+.gl p{font-size:15.5px;line-height:1.55}
+.cta{background:var(--coral);color:#fff;text-align:center;padding:60px 0}
+.cta h2{font-size:clamp(28px,4.6vw,44px);max-width:760px;margin:0 auto 10px}
+.cta p{max-width:580px;margin:0 auto;color:#fff0ed}
+details{background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-size:19px;font-weight:500}
+details p{margin-top:8px;color:var(--mute);font-size:16.5px}
+.legal{background:#e7ecff;padding:56px 0;border-top:2px solid var(--ink)}
+.legal article{max-width:800px}
+.legal h2{font-size:34px;margin-bottom:4px}
+.legal p{font-size:16.5px;color:#36356a;margin-top:10px}
+.upd{font-size:14px;color:var(--mute)}
+footer{background:var(--ink);color:#bcbbe6;padding:30px 0;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#fff;margin-right:16px}
+@media(max-width:820px){.hero .wrap,.split{grid-template-columns:1fr}.flow div:after{display:none}section{padding:50px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="globe" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#cfe0ff" stroke="#1d1b4f" stroke-width="4"/><path d="M50 8c-20 16-20 68 0 84M50 8c20 16 20 68 0 84M8 50h84M14 30h72M14 70h72" stroke="#1d1b4f" stroke-width="3" fill="none"/></symbol>
+<symbol id="laptop" viewBox="0 0 100 100"><rect x="18" y="20" width="64" height="44" rx="5" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><rect x="25" y="27" width="50" height="30" fill="#cfe0ff"/><path d="M6 72h88l-6 10H12z" fill="#3b5bff" stroke="#1d1b4f" stroke-width="3" stroke-linejoin="round"/></symbol>
+<symbol id="server" viewBox="0 0 100 100"><rect x="18" y="12" width="64" height="24" rx="5" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><rect x="18" y="38" width="64" height="24" rx="5" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><rect x="18" y="64" width="64" height="24" rx="5" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><g fill="#5fe0b7" stroke="#1d1b4f" stroke-width="2"><circle cx="30" cy="24" r="4"/><circle cx="30" cy="50" r="4"/><circle cx="30" cy="76" r="4"/></g><path d="M48 24h26M48 50h26M48 76h26" stroke="#1d1b4f" stroke-width="3" stroke-linecap="round"/></symbol>
+<symbol id="shield" viewBox="0 0 100 100"><path d="M50 8l36 12v28c0 24-16 38-36 46C30 86 14 72 14 48V20z" fill="#5fe0b7" stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round"/><path d="M32 50l14 14 24-28" stroke="#1d1b4f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="lock" viewBox="0 0 100 100"><path d="M32 44V32a18 18 0 0 1 36 0v12" fill="none" stroke="#1d1b4f" stroke-width="7"/><rect x="20" y="44" width="60" height="44" rx="8" fill="#ffcf33" stroke="#1d1b4f" stroke-width="4"/><circle cx="50" cy="64" r="6" fill="#1d1b4f"/><path d="M50 68v10" stroke="#1d1b4f" stroke-width="5" stroke-linecap="round"/></symbol>
+<symbol id="mail" viewBox="0 0 100 100"><rect x="10" y="24" width="80" height="54" rx="7" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><path d="M12 28l38 28 38-28" stroke="#1d1b4f" stroke-width="4" fill="none" stroke-linejoin="round"/></symbol>
+<symbol id="wifi" viewBox="0 0 100 100"><g fill="none" stroke="#1d1b4f" stroke-width="7" stroke-linecap="round"><path d="M10 40a56 56 0 0 1 80 0"/><path d="M24 54a36 36 0 0 1 52 0"/><path d="M38 68a16 16 0 0 1 24 0"/></g><circle cx="50" cy="82" r="6" fill="#ff6b57" stroke="#1d1b4f" stroke-width="3"/></symbol>
+<symbol id="phone" viewBox="0 0 100 100"><rect x="28" y="8" width="44" height="84" rx="9" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><rect x="34" y="20" width="32" height="54" fill="#ffd9d3"/><circle cx="50" cy="83" r="3.5" fill="#1d1b4f"/></symbol>
+<symbol id="key" viewBox="0 0 100 100"><circle cx="30" cy="50" r="18" fill="#ffcf33" stroke="#1d1b4f" stroke-width="4"/><circle cx="30" cy="50" r="6" fill="#fff" stroke="#1d1b4f" stroke-width="3"/><path d="M48 50h40M74 50v14M62 50v10" stroke="#1d1b4f" stroke-width="6" stroke-linecap="round"/></symbol>
+<symbol id="lens" viewBox="0 0 100 100"><circle cx="42" cy="42" r="26" fill="#cfe0ff" stroke="#1d1b4f" stroke-width="5"/><path d="M62 62l26 26" stroke="#1d1b4f" stroke-width="9" stroke-linecap="round"/></symbol>
+<symbol id="cursor" viewBox="0 0 100 100"><path d="M24 10l50 40-22 4 14 30-12 6-14-30-16 16z" fill="#fff" stroke="#1d1b4f" stroke-width="4" stroke-linejoin="round"/></symbol>
+<symbol id="hook" viewBox="0 0 100 100"><path d="M50 8v50a18 18 0 1 1-18-18" fill="none" stroke="#1d1b4f" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="12" r="7" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><path d="M62 78l14-12M30 40l-12-4" stroke="#ff6b57" stroke-width="5" stroke-linecap="round"/></symbol>
+</defs>
+</svg>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#top" aria-label="Weboras home">
+<svg width="36" height="36" viewBox="0 0 100 100" aria-hidden="true"><rect x="4" y="4" width="92" height="92" rx="22" fill="#3b5bff" stroke="#1d1b4f" stroke-width="5"/><g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M50 50L24 28M50 50l26-22M50 50L24 72M50 50l26 22"/></g><circle cx="50" cy="50" r="10" fill="#ffcf33" stroke="#1d1b4f" stroke-width="3"/></svg>
+Weboras
+</a>
+<nav aria-label="Main"><a href="#how">How the web works</a><a href="#skills">Skills</a><a href="#safe">Stay safe</a><a href="#words">Glossary</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#disclaimer">Disclaimer</a></nav>
+</div>
+</header>
+
+<main id="top">
+<div class="hero">
+<div class="wrap">
+<div>
+<span class="tag">The web, made simple</span>
+<h1>Understand the web. Use it with confidence.</h1>
+<p>Weboras is a plain-language guide to the internet we use every day: how a website reaches your screen, how to protect your accounts and which everyday digital skills are worth learning. No jargon, just clear ideas.</p>
+</div>
+<svg viewBox="0 0 520 420" role="img" aria-label="A web of connected devices: laptop, phone, server, mail and globe linked together">
+<g stroke="#fff" stroke-opacity=".6" stroke-width="3" stroke-dasharray="7 7"><path d="M260 210L100 90M260 210L420 90M260 210L90 320M260 210L430 320M100 90L420 90M90 320L430 320M100 90L90 320M420 90L430 320"/></g>
+<circle cx="260" cy="210" r="92" fill="#fff"/><use href="#globe" x="190" y="140" width="140" height="140"/>
+<g><circle cx="100" cy="90" r="52" fill="#ffcf33" stroke="#1d1b4f" stroke-width="4"/><use href="#laptop" x="62" y="52" width="76" height="76"/></g>
+<g><circle cx="420" cy="90" r="52" fill="#5fe0b7" stroke="#1d1b4f" stroke-width="4"/><use href="#phone" x="382" y="52" width="76" height="76"/></g>
+<g><circle cx="90" cy="320" r="52" fill="#ff6b57" stroke="#1d1b4f" stroke-width="4"/><use href="#server" x="52" y="282" width="76" height="76"/></g>
+<g><circle cx="430" cy="320" r="52" fill="#fff" stroke="#1d1b4f" stroke-width="4"/><use href="#mail" x="392" y="282" width="76" height="76"/></g>
+</svg>
+</div>
+</div>
+
+<section class="white" id="how">
+<div class="wrap">
+<div class="head"><h2>What happens when you open a website</h2><p>It feels instant, but a short chain of steps runs behind every page.</p></div>
+<div class="flow">
+<div><svg viewBox="0 0 100 100"><use href="#cursor"/></svg><h3>You type</h3><p>You enter a web address or tap a link in your browser.</p></div>
+<div><svg viewBox="0 0 100 100"><use href="#lens"/></svg><h3>Address lookup</h3><p>A directory service turns the name into a numeric address.</p></div>
+<div><svg viewBox="0 0 100 100"><use href="#server"/></svg><h3>Server replies</h3><p>A computer that stores the site sends back its files.</p></div>
+<div><svg viewBox="0 0 100 100"><use href="#laptop"/></svg><h3>Page appears</h3><p>Your browser assembles text, images and styles into the page.</p></div>
+</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="wrap">
+<div class="head"><h2>Everyday digital skills</h2><p>Four abilities that make life online smoother for almost everyone.</p></div>
+<div class="grid">
+<div class="card k1"><svg viewBox="0 0 100 100"><use href="#lens"/></svg><h3>Searching well</h3><p>Use specific words, try different phrasing and compare more than one result before trusting an answer.</p></div>
+<div class="card k2"><svg viewBox="0 0 100 100"><use href="#mail"/></svg><h3>Handling email</h3><p>Organise folders, unsubscribe from what you do not read and check the sender before opening links.</p></div>
+<div class="card k3"><svg viewBox="0 0 100 100"><use href="#wifi"/></svg><h3>Connecting wisely</h3><p>Know your home network, and be careful with open public Wi-Fi when handling private information.</p></div>
+<div class="card k4"><svg viewBox="0 0 100 100"><use href="#phone"/></svg><h3>Managing devices</h3><p>Keep storage tidy, back up important files and review which apps can use your camera or location.</p></div>
+</div>
+</div>
+</section>
+
+<section class="white" id="safe">
+<div class="wrap">
+<div class="split">
+<svg viewBox="0 0 460 340" role="img" aria-label="Illustration of online safety: a shield, padlock, key and a phishing hook warning"><rect width="460" height="340" fill="#e7ecff"/><circle cx="230" cy="170" r="130" fill="#fff" stroke="#1d1b4f" stroke-width="3"/><use href="#shield" x="160" y="90" width="140" height="140"/><use href="#lock" x="48" y="50" width="90" height="90"/><use href="#key" x="330" y="56" width="90" height="90"/><use href="#hook" x="48" y="206" width="90" height="90"/><use href="#mail" x="330" y="210" width="90" height="90"/><rect x="332" y="206" width="24" height="24" rx="12" fill="#ff6b57" stroke="#1d1b4f" stroke-width="3"/><path d="M344 211v8M344 224v1" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+<div>
+<h2>Staying safe online</h2>
+<p>Most online problems start with a rushed click. A few steady habits block the majority of them.</p>
+<ul class="chk">
+<li>Use a long, unique password for each important account.</li>
+<li>Turn on two-step sign-in wherever it is offered.</li>
+<li>Install updates for your device, browser and apps.</li>
+<li>Look for the padlock and check the web address before entering details.</li>
+<li>Pause on messages that create panic or promise surprise rewards.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<section class="dark" id="words">
+<div class="wrap">
+<div class="head"><h2>A tiny web glossary</h2><p>Words you will meet often, explained in one line each.</p></div>
+<div class="gl">
+<div><b>Browser</b><p>The app you use to open and view websites.</p></div>
+<div><b>URL</b><p>The full address of a page on the web.</p></div>
+<div><b>Server</b><p>A computer that stores websites and sends them to you.</p></div>
+<div><b>Cookie</b><p>A small file a site saves to remember your visit.</p></div>
+<div><b>Phishing</b><p>A fake message that tries to trick you into sharing details.</p></div>
+<div><b>Encryption</b><p>Scrambling data so only the right person can read it.</p></div>
+</div>
+</div>
+</section>
+
+<section class="cta">
+<div class="wrap"><h2>A safer web starts with small habits</h2><p>You do not need to be technical. Curiosity and a moment of caution go a long way.</p></div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<div class="head"><h2>Common questions</h2></div>
+<details><summary>Is the internet the same as the web?</summary><p>Not quite. The internet is the global network of connected computers; the web is one service that runs on it, made of pages you view in a browser.</p></details>
+<details><summary>How often should I change my passwords?</summary><p>Many experts focus on making them long and unique, and changing them if you suspect a problem or a service reports a breach.</p></details>
+<details><summary>What should I do if I click a suspicious link?</summary><p>Close the page, avoid entering any details, run your device's security checks and change passwords for any account you may have exposed.</p></details>
+<details><summary>Does Weboras give technical or security advice for my case?</summary><p>No. The site offers general information only. Please read the Disclaimer below.</p></details>
+</div>
+</section>
+
+<section class="legal" id="policies">
+<div class="wrap">
+<article id="disclaimer">
+<h2>Disclaimer</h2>
+<p class="upd">Last updated: November 2, 2026</p>
+<p>The content on Weboras is for general information and education only. It is not professional IT, cybersecurity, legal or financial advice, and it does not create any professional relationship between you and us.</p>
+<p>Technology and online threats change quickly, and the explanations here are simplified. For important accounts, business systems or suspected security incidents, consult a qualified professional or the official support of the service you use. Always follow the instructions of your bank, employer or device maker.</p>
+<p>Illustrations are generic and for explanation only. Any trademarks or product names mentioned belong to their owners. You use this information at your own risk.</p>
+</article>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<div>&copy; 2026 Weboras. All rights reserved.</div>
+<div><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="#disclaimer">Disclaimer</a></div>
+</div>
+</footer>
+</body>
+</html>
